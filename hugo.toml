@@ -1,9 +1,8 @@
 baseURL = 'https://cuzmi.github.io/'
-languageCode = 'zh-cn'
-defaultContentLanguage = 'zh'
-hasCJKLanguage = true
-title = 'Wesley 的博客'
 theme = 'PaperMod'
+hasCJKLanguage = true
+defaultContentLanguage = 'zh'
+defaultContentLanguageInSubdir = false
 
 [params]
 ShowReadingTime = true
@@ -11,19 +10,46 @@ ShowToc = true
 ShowBreadCrumbs = true
 ShowPostNavLinks = true
 
-[[menu.main]]
+[languages.zh]
+label = '中文'
+weight = 1
+title = 'CuzMi'
+
+[[languages.zh.menus.main]]
 name = '研究笔记'
 url = '/research/'
 weight = 1
-[[menu.main]]
-name = '读书'
-url = '/reading/'
+[[languages.zh.menus.main]]
+name = '看过'
+url = '/reviews/'
 weight = 2
-[[menu.main]]
+[[languages.zh.menus.main]]
 name = '随想'
 url = '/thoughts/'
 weight = 3
-[[menu.main]]
+[[languages.zh.menus.main]]
 name = '标签'
 url = '/tags/'
+weight = 4
+
+[languages.en]
+label = 'English'
+weight = 2
+title = 'CuzMi'
+
+[[languages.en.menus.main]]
+name = 'Research'
+url = '/en/research/'
+weight = 1
+[[languages.en.menus.main]]
+name = 'Reviews'
+url = '/en/reviews/'
+weight = 2
+[[languages.en.menus.main]]
+name = 'Thoughts'
+url = '/en/thoughts/'
+weight = 3
+[[languages.en.menus.main]]
+name = 'Tags'
+url = '/en/tags/'
 weight = 4
