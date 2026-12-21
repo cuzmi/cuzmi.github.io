@@ -91,3 +91,23 @@
 .math-block.compact mtable[columnalign="right left"] mtd:last-child {
     text-align: left;
 }
+
+.post-content #exploration {
+    margin-top: 28px;
+    scroll-margin-top: 2em;
+}
+
+.post-content #exploration > strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.post-content #exploration + p,
+.post-content #exploration > strong {
+    word-break: normal;
+    text-wrap: balance;
+}
+
+.post-content #exploration + p .en-term {
+    white-space: nowrap;
+}
