@@ -25,3 +25,39 @@
         font-size: 16px;
     }
 }
+
+.post-single:has(.math-block.compact) {
+    --content-gap: 6px;
+    font-size: 16px;
+    line-height: 1.55;
+}
+
+.post-single:has(.math-block.compact) .post-title {
+    font-size: clamp(23px, 5vw, 30px);
+    text-wrap: balance;
+}
+
+.post-content:has(.math-block.compact) {
+    margin-block: 12px;
+    text-wrap: pretty;
+}
+
+.post-content .math-block.compact {
+    padding-block: 2px;
+    font-size: clamp(11.5px, 4vw - 1.25px, 16px);
+    word-break: normal;
+    white-space: nowrap;
+}
+
+.math-block.compact mover mpadded {
+    width: auto;
+}
+
+/* Keep both sides of an aligned derivation on the same axis. */
+.math-block.compact mtable[columnalign="right left"] mtd:first-child {
+    text-align: right;
+}
+
+.math-block.compact mtable[columnalign="right left"] mtd:last-child {
+    text-align: left;
+}
