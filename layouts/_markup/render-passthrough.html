@@ -1,4 +1,11 @@
 {{- $block := eq .Type "block" -}}
-{{- if $block }}<div class="math-block{{ if .Page.Params.compact }} compact{{ end }}">{{ end -}}
+{{- if $block -}}
+  <div class="math-block{{ if .Page.Params.compact }} compact{{ end }}">
+  {{- /* Only show a typeset image if it matches the current formula. Keep MathML for screen readers. */ -}}
+  {{- $key := substr (crypto.SHA256 (strings.TrimSpace .Inner)) 0 16 -}}
+  {{- with resources.Get (printf "equations/%s/%s.svg" .Page.File.ContentBaseName $key) -}}
+    <img class="equation" src="{{ .RelPermalink }}" alt="">
+  {{- end -}}
+{{- end -}}
 {{- transform.ToMath .Inner (dict "displayMode" $block) -}}
 {{- if $block }}</div>{{ end -}}

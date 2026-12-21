@@ -27,9 +27,9 @@
 }
 
 .post-single:has(.math-block.compact) {
-    --content-gap: 6px;
+    --content-gap: 8px;
     font-size: 16px;
-    line-height: 1.55;
+    line-height: 1.68;
 }
 
 .post-single:has(.math-block.compact) .post-title {
@@ -38,15 +38,45 @@
 }
 
 .post-content:has(.math-block.compact) {
-    margin-block: 12px;
+    margin-block: 20px;
     text-wrap: pretty;
 }
 
+.post-content:has(.math-block.compact) > p:has(> strong:first-child + .katex) {
+    margin-top: 28px;
+}
+
+.post-content:has(.math-block.compact) > p > .katex {
+    margin-inline: .12em;
+}
+
 .post-content .math-block.compact {
-    padding-block: 2px;
+    margin-block: 13px;
     font-size: clamp(11.5px, 4vw - 1.25px, 16px);
     word-break: normal;
     white-space: nowrap;
+}
+
+.post-content .math-block:has(> .equation) {
+    padding: 0;
+}
+
+.post-content .math-block img.equation {
+    margin: 0 auto;
+    border-radius: 0;
+    opacity: .9;
+}
+
+[data-theme="dark"] .math-block img.equation {
+    filter: invert(1);
+}
+
+.math-block .equation + .katex {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
 }
 
 .math-block.compact mover mpadded {
