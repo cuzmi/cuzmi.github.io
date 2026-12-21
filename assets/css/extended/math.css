@@ -1,0 +1,27 @@
+.post-content .math-block {
+    overflow-x: auto;
+    padding-block: 0.4em;
+    margin-bottom: var(--content-gap);
+}
+
+.post-content .math-block math {
+    width: max-content;
+    margin-inline: auto;
+}
+
+@media (max-width: 460px) {
+    .post-single:has(.math-block) .post-title {
+        font-size: 30px;
+        text-wrap: balance;
+    }
+
+    .post-content.md-content:has(.math-block) table :is(th, td) {
+        min-width: 0;
+        padding-inline: 5px;
+        font-size: 16px;
+    }
+
+    .post-content .math-block {
+        font-size: 16px;
+    }
+}

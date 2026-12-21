@@ -4,6 +4,12 @@ hasCJKLanguage = true
 defaultContentLanguage = 'zh'
 defaultContentLanguageInSubdir = false
 
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['$$', '$$']]
+inline = [['$', '$']]
+
 [params]
 ShowReadingTime = true
 ShowToc = true
