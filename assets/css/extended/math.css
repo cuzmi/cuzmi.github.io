@@ -92,6 +92,14 @@
     text-align: left;
 }
 
+.post-content #question {
+    margin-top: 22px;
+}
+
+.post-content #question + p {
+    margin-top: 14px;
+}
+
 .post-content #exploration {
     margin-top: 28px;
     scroll-margin-top: 2em;
